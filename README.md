@@ -39,6 +39,12 @@ Supported radios:
 
 V1.8 has passed its unit tests and its screens were checked on Android 17. It has not yet been tested with a server and a radio, and the SD7 radio type has not been field-tested. Please report results.
 
+## Licence
+
+MeshRelay Gateway is closed source. It is free to use, and you may redistribute unmodified copies of the published APK (for example in an app catalogue or MDM) as long as the licence and third-party notices go with it and no fee is charged for the app. See [LICENSE](LICENSE) for the full terms, including the warranty disclaimer.
+
+MeshRelay Gateway uses open-source components under their own licences. See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
+
 ## Source
 
 This repository holds the released app only. The source code is not published at this time.
